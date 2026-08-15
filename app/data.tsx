@@ -87,6 +87,16 @@ export const PROJECTS: Project[] = [
     tag: "DevTool",
     year: "2024",
   },
+  {
+    n: "06",
+    title: "Waypoint",
+    blurb:
+      "Website for Waypoint Plumbing in Indianapolis — services, pricing, and online booking.",
+    url: "waypointindy.com",
+    href: "https://waypointindy.com",
+    tag: "Client",
+    year: "2026",
+  },
 ];
 
 export const EXPERIENCE: ExperienceEntry[] = [
