@@ -26,15 +26,13 @@ function EditorialHero() {
 
       <h1 className="serif hero-title">
         <span style={{ color: "var(--indigo)" }}>
-          You don&apos;t need an agency.
+          Software for small businesses,
         </span>
         <br />
-        You need{" "}
+        built by{" "}
         <span style={{ color: "var(--accent)", whiteSpace: "nowrap" }}>
-          one engineer + AI
+          one engineer.
         </span>
-        <br />
-        <em style={{ fontStyle: "italic" }}>in the trenches</em> with you.
       </h1>
 
       <div id="about" className="greeting-row">
@@ -55,7 +53,8 @@ function EditorialHero() {
 
       <div className="hero-grid">
         <p style={{ fontSize: 17, lineHeight: 1.55, margin: 0 }}>
-          Just one person, sleeves up, building it with you. Apps, web, infra, design, data, and the glue.
+          Websites, apps and the tools behind them. I&apos;ve helped build
+          two startups that were acquired.
         </p>
       </div>
 
@@ -111,14 +110,8 @@ function CapabilitiesGrid() {
             letterSpacing: "0.12em",
           }}
         >
-          № 02 · WHAT I CAN BUILD WITH YOU
+          WHAT I CAN HELP WITH
         </h2>
-        <span
-          className="mono"
-          style={{ fontSize: 11, color: "var(--muted)" }}
-        >
-          END-TO-END · ONE PERSON
-        </span>
       </div>
       <div className="cap-grid">
         {CAPABILITIES.map((col) => (
@@ -135,10 +128,6 @@ function CapabilitiesGrid() {
           </div>
         ))}
       </div>
-      <p className="serif cap-footer-note">
-        The whole stack — design, code, integrations, data —
-        by one person who decides what&apos;s worth doing.
-      </p>
     </section>
   );
 }
@@ -156,7 +145,7 @@ function ExperienceGrid() {
             letterSpacing: "0.12em",
           }}
         >
-          THE RECEIPTS
+          WHERE I&apos;VE WORKED
         </h2>
       </div>
 
@@ -222,14 +211,8 @@ function ProjectsIndex() {
             letterSpacing: "0.12em",
           }}
         >
-          WHAT WE&apos;VE SHIPPED
+          WHAT I&apos;VE BUILT
         </h2>
-        <span
-          className="mono"
-          style={{ fontSize: 11, color: "var(--muted)" }}
-        >
-          {PROJECTS.length} ENTRIES
-        </span>
       </div>
       <ol style={{ listStyle: "none", padding: 0, margin: "28px 0 0" }}>
         {PROJECTS.map((p) => {
