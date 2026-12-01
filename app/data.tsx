@@ -52,6 +52,16 @@ export const PROJECTS: Project[] = [
   },
   {
     n: "02",
+    title: "Waypoint",
+    blurb:
+      "Website for Waypoint Plumbing in Indianapolis — services, pricing, and online booking.",
+    url: "waypointindy.com",
+    href: "https://waypointindy.com",
+    tag: "Client",
+    year: "2026",
+  },
+  {
+    n: "03",
     title: "Dials",
     blurb: "Helping independent watch stores spin up bespoke storefronts.",
     url: "dials.dev",
@@ -60,7 +70,7 @@ export const PROJECTS: Project[] = [
     year: "2024",
   },
   {
-    n: "03",
+    n: "04",
     title: "Googoobear",
     blurb:
       "A library of original short stories for kids — read-aloud-friendly, illustrated.",
@@ -70,7 +80,7 @@ export const PROJECTS: Project[] = [
     year: "2025",
   },
   {
-    n: "04",
+    n: "05",
     title: "starter-mini-app",
     blurb: "Zero-config scaffold for shipping mini apps fast. Open source.",
     url: "npm",
@@ -79,23 +89,13 @@ export const PROJECTS: Project[] = [
     year: "2024",
   },
   {
-    n: "05",
+    n: "06",
     title: "Mini App Assets",
     blurb: "Free, drop-in asset library for mini app developers.",
     url: "miniappassets.com",
     href: "https://miniappassets.com",
     tag: "DevTool",
     year: "2024",
-  },
-  {
-    n: "06",
-    title: "Waypoint",
-    blurb:
-      "Website for Waypoint Plumbing in Indianapolis — services, pricing, and online booking.",
-    url: "waypointindy.com",
-    href: "https://waypointindy.com",
-    tag: "Client",
-    year: "2026",
   },
 ];
 
