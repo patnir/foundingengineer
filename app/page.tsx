@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { CAPABILITIES, EXPERIENCE, PROJECTS } from "./data";
+import PrintBand from "./print-band";
 
 function EditorialHero() {
   return (
@@ -24,7 +25,7 @@ function EditorialHero() {
       </div>
 
       <h1 className="serif hero-title">
-        <span style={{ color: "var(--muted)" }}>
+        <span style={{ color: "var(--indigo)" }}>
           You don&apos;t need an agency.
         </span>
         <br />
@@ -106,7 +107,7 @@ function CapabilitiesGrid() {
           style={{
             fontSize: 12,
             margin: 0,
-            color: "var(--muted)",
+            color: "var(--indigo)",
             letterSpacing: "0.12em",
           }}
         >
@@ -151,7 +152,7 @@ function ExperienceGrid() {
           style={{
             fontSize: 12,
             margin: 0,
-            color: "var(--muted)",
+            color: "var(--indigo)",
             letterSpacing: "0.12em",
           }}
         >
@@ -217,7 +218,7 @@ function ProjectsIndex() {
           style={{
             fontSize: 12,
             margin: 0,
-            color: "var(--muted)",
+            color: "var(--indigo)",
             letterSpacing: "0.12em",
           }}
         >
@@ -318,7 +319,7 @@ function SiteFooter() {
         className="mono"
         style={{
           fontSize: 11,
-          color: "var(--muted)",
+          color: "var(--paper-2)",
           letterSpacing: "0.12em",
         }}
       >
@@ -332,6 +333,7 @@ export default function Home() {
   return (
     <main style={{ position: "relative", zIndex: 0 }}>
       <EditorialHero />
+      <PrintBand />
       <CapabilitiesGrid />
       <ProjectsIndex />
       <ExperienceGrid />

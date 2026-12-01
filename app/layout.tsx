@@ -65,7 +65,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#d2532a",
+  themeColor: "#c4502a",
 };
 
 export default function RootLayout({
@@ -85,7 +85,7 @@ export default function RootLayout({
         <link
           rel="mask-icon"
           href="/assets/safari-pinned-tab.svg"
-          color="#d2532a"
+          color="#c4502a"
         />
         {children}
       </body>
