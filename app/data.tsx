@@ -107,7 +107,7 @@ export const EXPERIENCE: ExperienceEntry[] = [
     role: "Co-Founder · Lead Engineer",
     note: (
       <>
-        Co-founded. Grew to 500K weekly users. Incubated at{" "}
+        Co-founder. Grew to 500K weekly users. Incubated at{" "}
         <a
           href="https://www.atomic.vc/"
           target="_blank"
