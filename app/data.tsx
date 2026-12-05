@@ -126,7 +126,20 @@ export const EXPERIENCE: ExperienceEntry[] = [
     year: "2018–21",
     company: "Ridgeline",
     role: "Technical Lead · Accounting",
-    note: "15th employee. Built the accounting system behind $80B in assets.",
+    note: (
+      <>
+        15th employee. Built the double-entry accounting system. Now valued at{" "}
+        <a
+          href="https://www.wealthmanagement.com/advisor-support-platforms/investment-management-platform-ridgeline-raises-250m-series-e"
+          target="_blank"
+          rel="noopener noreferrer"
+          style={inlineLinkStyle}
+        >
+          $1.4B
+        </a>
+        .
+      </>
+    ),
     tag: "now 500+ people",
     href: "https://ridgeline.ai/",
   },
