@@ -89,7 +89,17 @@ function ExperienceGrid() {
                 >
                   {e.year}
                 </div>
-                {acquired ? (
+                {acquired && e.newsHref ? (
+                  <a
+                    href={e.newsHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="pill accent"
+                    style={{ fontSize: 10, textDecoration: "none" }}
+                  >
+                    {e.tag.toUpperCase()} ↗
+                  </a>
+                ) : acquired ? (
                   <span className="pill accent" style={{ fontSize: 10 }}>
                     {e.tag.toUpperCase()}
                   </span>

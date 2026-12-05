@@ -17,6 +17,7 @@ export type ExperienceEntry = {
   note: ReactNode;
   tag: string;
   href?: string;
+  newsHref?: string;
 };
 
 const inlineLinkStyle: React.CSSProperties = {
@@ -91,7 +92,7 @@ export const EXPERIENCE: ExperienceEntry[] = [
     role: "Technical Lead · Base Privacy",
     note: "Lead engineer on Base Privacy. Launched Base Verify.",
     tag: "now",
-    href: "https://www.coinbase.com/blog/Coinbase-acquires-team-to-accelerate-privacy-efforts-on-Base",
+    href: "https://www.coinbase.com/",
   },
   {
     year: "2023–25",
@@ -100,6 +101,8 @@ export const EXPERIENCE: ExperienceEntry[] = [
     note: "Led the cross-chain bridge work.",
     tag: "acquired → Coinbase",
     href: "https://ironfish.network/",
+    newsHref:
+      "https://www.coinbase.com/blog/Coinbase-acquires-team-to-accelerate-privacy-efforts-on-Base",
   },
   {
     year: "2021–23",
@@ -121,6 +124,7 @@ export const EXPERIENCE: ExperienceEntry[] = [
     ),
     tag: "acquired → Kerberus",
     href: "https://www.kerberus.com/articles/fire/",
+    newsHref: "https://www.kerberus.com/articles/fire/",
   },
   {
     year: "2018–21",
