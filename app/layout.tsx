@@ -24,9 +24,9 @@ const jetbrainsMono = JetBrains_Mono({
 const SITE_URL = "https://foundingengineer.com";
 const SITE_NAME = "foundingengineer.com";
 const SITE_TITLE =
-  "foundingengineer.com · software for small businesses";
+  "Rahul Patni";
 const SITE_DESCRIPTION =
-  "Software for small businesses, built by one engineer.";
+  "Projects and work by Rahul Patni.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

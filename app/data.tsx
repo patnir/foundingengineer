@@ -19,16 +19,6 @@ export type ExperienceEntry = {
   href?: string;
 };
 
-export type CapabilityItem = {
-  label: string;
-  meta: string;
-};
-
-export type CapabilityGroup = {
-  title: string;
-  items: CapabilityItem[];
-};
-
 const inlineLinkStyle: React.CSSProperties = {
   color: "var(--accent)",
   textDecoration: "underline",
@@ -57,15 +47,6 @@ export const PROJECTS: Project[] = [
   },
   {
     n: "03",
-    title: "Dials",
-    blurb: "Online stores for independent watch shops.",
-    url: "dials.dev",
-    href: "https://dials.dev",
-    tag: "Client",
-    year: "2024",
-  },
-  {
-    n: "04",
     title: "Googoobear",
     blurb:
       "Illustrated short stories for kids.",
@@ -73,6 +54,15 @@ export const PROJECTS: Project[] = [
     href: "https://googoobear.com",
     tag: "Product",
     year: "2025",
+  },
+  {
+    n: "04",
+    title: "Dials",
+    blurb: "Online stores for independent watch shops.",
+    url: "dials.dev",
+    href: "https://dials.dev",
+    tag: "Client",
+    year: "2024",
   },
   {
     n: "05",
@@ -139,32 +129,5 @@ export const EXPERIENCE: ExperienceEntry[] = [
     note: "15th employee. Built the accounting system behind $80B in assets.",
     tag: "now 500+ people",
     href: "https://ridgeline.ai/",
-  },
-];
-
-export const CAPABILITIES: CapabilityGroup[] = [
-  {
-    title: "Build",
-    items: [
-      { label: "Websites", meta: "Next.js" },
-      { label: "Web apps", meta: "React" },
-      { label: "iOS & Android apps", meta: "Swift · React Native" },
-    ],
-  },
-  {
-    title: "Connect",
-    items: [
-      { label: "Shopify", meta: "Stores" },
-      { label: "Stripe", meta: "Payments" },
-      { label: "QuickBooks", meta: "Accounting" },
-    ],
-  },
-  {
-    title: "Add",
-    items: [
-      { label: "AI features", meta: "OpenAI · Anthropic" },
-      { label: "Logins & email", meta: "Clerk · Postmark" },
-      { label: "Databases", meta: "Postgres" },
-    ],
   },
 ];
