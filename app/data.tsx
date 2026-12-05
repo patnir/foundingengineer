@@ -87,20 +87,24 @@ export const PROJECTS: Project[] = [
 
 export const EXPERIENCE: ExperienceEntry[] = [
   {
-    year: "2025 →",
-    company: "Coinbase",
-    role: "Technical Lead · Base Privacy",
-    note: "Lead engineer on Base Privacy. Launched Base Verify.",
-    tag: "now",
-  },
-  {
-    year: "2023–25",
-    company: "Ironfish",
-    role: "Staff Software Engineer",
-    note: "Led the cross-chain bridge work.",
-    tag: "acquired → Coinbase",
-    newsHref:
-      "https://www.coinbase.com/blog/Coinbase-acquires-team-to-accelerate-privacy-efforts-on-Base",
+    year: "2018–21",
+    company: "Ridgeline",
+    role: "Technical Lead · Accounting",
+    note: (
+      <>
+        15th employee. Built the double-entry accounting system. Now valued at{" "}
+        <a
+          href="https://www.wealthmanagement.com/advisor-support-platforms/investment-management-platform-ridgeline-raises-250m-series-e"
+          target="_blank"
+          rel="noopener noreferrer"
+          style={inlineLinkStyle}
+        >
+          $1.4B
+        </a>
+        .
+      </>
+    ),
+    tag: "now 500+ people",
   },
   {
     year: "2021–23",
@@ -124,23 +128,19 @@ export const EXPERIENCE: ExperienceEntry[] = [
     newsHref: "https://www.kerberus.com/articles/fire/",
   },
   {
-    year: "2018–21",
-    company: "Ridgeline",
-    role: "Technical Lead · Accounting",
-    note: (
-      <>
-        15th employee. Built the double-entry accounting system. Now valued at{" "}
-        <a
-          href="https://www.wealthmanagement.com/advisor-support-platforms/investment-management-platform-ridgeline-raises-250m-series-e"
-          target="_blank"
-          rel="noopener noreferrer"
-          style={inlineLinkStyle}
-        >
-          $1.4B
-        </a>
-        .
-      </>
-    ),
-    tag: "now 500+ people",
+    year: "2023–25",
+    company: "Ironfish",
+    role: "Staff Software Engineer",
+    note: "Led the cross-chain bridge work.",
+    tag: "acquired → Coinbase",
+    newsHref:
+      "https://www.coinbase.com/blog/Coinbase-acquires-team-to-accelerate-privacy-efforts-on-Base",
+  },
+  {
+    year: "2025 →",
+    company: "Coinbase",
+    role: "Technical Lead · Base Privacy",
+    note: "Lead engineer on Base Privacy. Launched Base Verify.",
+    tag: "now",
   },
 ];
