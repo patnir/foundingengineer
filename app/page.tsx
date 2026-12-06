@@ -40,7 +40,7 @@ function TopNav() {
               </svg>
             </a>
             <a
-              href="https://x.com/iamrahulpatni"
+              href="https://x.com/patnir"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="X"
